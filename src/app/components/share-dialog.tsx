@@ -76,7 +76,7 @@ const REDES: Red[] = [
 ]
 
 const botonRed =
-  'flex min-h-[64px] flex-col items-center justify-center gap-1.5 rounded-xl border border-[#E9E4D6] bg-[#FFFBF0] px-2 py-3 text-sm font-bold text-[#181B09] transition-colors hover:border-[#02ACA3] hover:text-[#087d79] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#02ACA3]/20'
+  'flex min-h-[64px] flex-col items-center justify-center gap-1.5 rounded-xl border border-linea bg-[#FFFBF0] px-2 py-3 text-sm font-bold text-tinta transition-colors hover:border-turquesa hover:text-turquesa-oscuro focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-turquesa/20'
 
 export function ShareDialog({ title, text }: ShareDialogProps) {
   const [open, setOpen] = useState(false)
@@ -140,24 +140,24 @@ export function ShareDialog({ title, text }: ShareDialogProps) {
 
   return (
     <Dialog.Root open={open} onOpenChange={cambiarApertura}>
-      <Dialog.Trigger className="mt-5 flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg border border-[#E9E4D6] bg-[#FFFBF0] px-[13px] py-2.5 text-sm font-bold transition-colors hover:border-[#02ACA3] hover:text-[#087d79] sm:mt-0 sm:w-auto">
+      <Dialog.Trigger className="mt-5 flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg border border-linea bg-crema px-[13px] py-2.5 text-sm font-bold transition-colors hover:border-turquesa hover:text-turquesa-oscuro sm:mt-0 sm:w-auto">
         <Share2 size={16} />
         <span>Compartir formulario</span>
       </Dialog.Trigger>
 
       <Dialog.Portal>
-        <Dialog.Backdrop className="fixed inset-0 z-40 bg-[#181B09]/40 transition-opacity data-[ending-style]:opacity-0 data-[starting-style]:opacity-0" />
+        <Dialog.Backdrop className="fixed inset-0 z-40 bg-tinta/40 transition-opacity data-[ending-style]:opacity-0 data-[starting-style]:opacity-0" />
         {/* Móvil: hoja inferior. Escritorio (sm+): modal centrado */}
-        <Dialog.Popup className="fixed inset-x-0 bottom-0 z-50 max-h-[90vh] overflow-y-auto rounded-t-2xl bg-white p-6 text-[#181B09] shadow-[0_-10px_40px_rgba(24,27,9,.15)] outline-none transition-all data-[ending-style]:opacity-0 data-[starting-style]:opacity-0 max-sm:data-[ending-style]:translate-y-4 max-sm:data-[starting-style]:translate-y-4 sm:inset-x-auto sm:bottom-auto sm:left-1/2 sm:top-1/2 sm:w-[min(440px,calc(100vw-32px))] sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-2xl sm:shadow-[0_17px_45px_rgba(24,27,9,.18)]">
+        <Dialog.Popup className="fixed inset-x-0 bottom-0 z-50 max-h-[90vh] overflow-y-auto rounded-t-2xl bg-white p-6 text-tinta shadow-[0_-10px_40px_rgba(24,27,9,.15)] outline-none transition-all data-[ending-style]:opacity-0 data-[starting-style]:opacity-0 max-sm:data-[ending-style]:translate-y-4 max-sm:data-[starting-style]:translate-y-4 sm:inset-x-auto sm:bottom-auto sm:left-1/2 sm:top-1/2 sm:w-[min(440px,calc(100vw-32px))] sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-2xl sm:shadow-[0_17px_45px_rgba(24,27,9,.18)]">
           <div className="mb-5 flex items-start justify-between gap-4">
             <div>
               <Dialog.Title className="m-0 text-xl font-bold tracking-[-.02em]">Compartir formulario</Dialog.Title>
-              <Dialog.Description className="mt-1 text-sm text-[#656851]">
+              <Dialog.Description className="mt-1 text-sm text-texto-suave">
                 Invita a más gente al mini-hackathon.
               </Dialog.Description>
             </div>
             <Dialog.Close
-              className="flex h-9 w-9 flex-none cursor-pointer items-center justify-center rounded-lg text-[#656851] transition-colors hover:bg-[#FFFBF0] hover:text-[#181B09]"
+              className="flex h-9 w-9 flex-none cursor-pointer items-center justify-center rounded-lg text-texto-suave transition-colors hover:bg-[#FFFBF0] hover:text-tinta"
               aria-label="Cerrar"
             >
               <X size={18} />
@@ -199,20 +199,20 @@ export function ShareDialog({ title, text }: ShareDialogProps) {
                 readOnly
                 value={url}
                 onFocus={(event) => event.target.select()}
-                className="h-[42px] min-w-0 flex-1 rounded-lg border border-[#E9E4D6] bg-[#fffdfa] px-3 text-sm text-[#656851] outline-none focus:border-[#02ACA3]"
+                className="h-[42px] min-w-0 flex-1 rounded-lg border border-linea bg-crema px-3 text-sm text-texto-suave outline-none focus:border-turquesa"
               />
               <button
                 type="button"
                 onClick={copiarEnlace}
-                className="h-[42px] flex-none cursor-pointer rounded-lg bg-[#02ACA3] px-4 text-sm font-bold text-white transition-colors hover:bg-[#087d79]"
+                className="h-[42px] flex-none cursor-pointer rounded-lg bg-turquesa px-4 text-sm font-bold text-white transition-colors hover:bg-turquesa-oscuro"
               >
                 {copiado ? '¡Copiado!' : 'Copiar'}
               </button>
             </div>
             <p className="m-0 mt-2 min-h-5 text-sm" aria-live="polite">
-              {copiado && <span className="text-[#087d79]">Enlace copiado al portapapeles.</span>}
+              {copiado && <span className="text-turquesa-oscuro">Enlace copiado al portapapeles.</span>}
               {errorCopia && (
-                <span className="text-[#ce5d37]">No se ha podido copiar. Selecciona el enlace y cópialo a mano.</span>
+                <span className="text-error-foreground">No se ha podido copiar. Selecciona el enlace y cópialo a mano.</span>
               )}
             </p>
           </div>
@@ -221,7 +221,7 @@ export function ShareDialog({ title, text }: ShareDialogProps) {
             <button
               type="button"
               onClick={compartirNativo}
-              className="mt-2 w-full cursor-pointer rounded-lg border border-[#E9E4D6] px-4 py-2.5 text-sm font-bold transition-colors hover:border-[#02ACA3] hover:text-[#087d79]"
+              className="mt-2 w-full cursor-pointer rounded-lg border border-linea px-4 py-2.5 text-sm font-bold transition-colors hover:border-turquesa hover:text-turquesa-oscuro"
             >
               Más opciones…
             </button>

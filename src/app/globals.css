@@ -3,23 +3,41 @@
 @import 'shadcn/tailwind.css';
 
 :root {
-  --crema: #FFFBF0;
-  --crema-alta: #FFF6DB;
+  --crema: #fffdfa;
   --turquesa: #02ACA3;
+  --turquesa-oscuro: #087D79;
   --mostaza: #F9C43E;
   --tinta: #181B09;
   --texto-suave: #656851;
   --linea: #E9E4D6;
+
+  --importante-foreground: #ce5d37;
+  --importante-background: #fbeae4;
+
+  --error-foreground: var(--importante-foreground);
+  --error-background: var(--importante-background);
+
+  --success-background: #e5f7f5;
+  --success-foreground: var(--turquesa-oscuro);
 }
 
 @theme inline {
   --color-crema: var(--crema);
-  --color-crema-alta: var(--crema-alta);
   --color-turquesa: var(--turquesa);
+  --color-turquesa-oscuro: var(--turquesa-oscuro);
   --color-mostaza: var(--mostaza);
   --color-tinta: var(--tinta);
   --color-texto-suave: var(--texto-suave);
   --color-linea: var(--linea);
+
+  --color-importante-foreground: var(--importante-foreground);
+  --color-importante-background:var(--importante-background);
+
+  --color-error-foreground: var(--error-foreground);
+  --color-error-background: var(--error-background);
+
+  --color-success-background: var(--success-background);
+  --color-success-foreground: var(--success-foreground);
 }
 
 @layer base {
