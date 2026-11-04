@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+:root {
+  --crema: #FFFBF0;
+  --crema-alta: #FFF6DB;
+  --turquesa: #02ACA3;
+  --mostaza: #F9C43E;
+  --tinta: #181B09;
+  --texto-suave: #656851;
+  --linea: #E9E4D6;
+}
+
+@theme inline {
+  --color-crema: var(--crema);
+  --color-crema-alta: var(--crema-alta);
+  --color-turquesa: var(--turquesa);
+  --color-mostaza: var(--mostaza);
+  --color-tinta: var(--tinta);
+  --color-texto-suave: var(--texto-suave);
+  --color-linea: var(--linea);
+}
+
+@layer base {
+  * { @apply box-border border-linea; }
+  html { @apply scroll-smooth; }
+  body { 
+    @apply m-0 bg-crema text-tinta; 
+    font-family: Arial, Helvetica, sans-serif; 
+  }
+  button, input, textarea { font: inherit; }
+}
