@@ -51,7 +51,6 @@ export default function Page() {
           </svg>
         </div>
         <p className="mt-[26px] text-base leading-[1.6] text-texto-suave">
-          
           Inscripción individual oficial para estudiantes. Demuestra tu solvencia técnica y conecta con proyectos de desarrollo reales.
         </p>
       </section>
@@ -61,14 +60,20 @@ export default function Page() {
           className="mb-[52px] rounded-[14px] border border-[#E9E4D6] bg-white px-5 py-7 shadow-[0_17px_45px_rgba(24,27,9,.06)] sm:mb-[90px] sm:rounded-[18px] sm:px-[47px] sm:pb-10 sm:pt-[42px]"
           aria-labelledby="form-title"
         >
-          <div className="mb-[25px] block border-b border-[#E9E4D6] pb-6 sm:mb-[31px] sm:flex sm:items-start sm:justify-between sm:pb-[31px]">
+          <div className="mb-[25px] block border-b border-[#E9E4D6] pb-6 sm:mb-[31px] sm:flex sm:items-center sm:justify-between sm:pb-[31px]">
             <div>
               {/* <span className="mb-2 block text-sm font-extrabold tracking-[.18em] text-[#087d79]">
                 INSCRIPCIÓN
               </span> */}
-              <h2 id="form-title" className="m-0 text-3xl font-bold tracking-[-.04em]">
-                Cuéntanos sobre ti
-              </h2>
+               {estado.estado === 'ok' ? (
+                <h2 id="form-title" className="m-0 text-3xl font-bold tracking-[-.04em]">
+                    Formulario enviado
+                </h2>
+               ) : (
+                <h2 id="form-title" className="m-0 text-3xl font-bold tracking-[-.04em]">
+                    Cuéntanos sobre ti
+                </h2>
+               )}
             </div>
             <ShareDialog title="Mini-hackathon · I.E.S Al-Ándalus" text="Formulario de inscripción" />
           </div>
@@ -248,6 +253,7 @@ export default function Page() {
       </div>
       <footer className="block border-t border-[#E9E4D6] py-6 text-sm leading-8 tracking-[.08em] text-texto-suave sm:flex sm:justify-between">
         <span>MINI-HACKATHON · I.E.S AL-ÁNDALUS</span>
+        <span>Ser Migrantes S.L · Desirée Rueda Torres.</span> 
         <span>Hecho para aprender, crear y compartir.</span>
       </footer>
     </main>
