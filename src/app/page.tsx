@@ -360,10 +360,11 @@ export default function Page() {
           )}
         </section>
       </div>
-      <footer className="block border-t border-linea py-6 text-sm leading-8 tracking-[.08em] text-texto-suave sm:flex sm:justify-between">
+      <footer className="flex md:flex-row flex-col border-t border-linea py-6 text-sm leading-7 gap-5 
+      tracking-[.08em] text-texto-suave sm:flex sm:justify-between">
         <span>MINI-HACKATHON · I.E.S AGUADULCE</span>
         <span>Ser Migrantes S.L · Desirée Rueda Torres.</span> 
-        <span>Hecho para aprender, crear y compartir.</span>
+        <span className='text-xs'>Hecho para aprender, crear y compartir.</span>
       </footer>
     </main>
   )
