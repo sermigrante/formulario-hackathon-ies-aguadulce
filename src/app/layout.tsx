@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Mini-hackathon · I.E.S Al-Ándalus',
-  description: 'Formulario de inscripción al mini-hackathon del I.E.S Al-Ándalus.',
+  title: 'Mini-hackathon · I.E.S Aguadulce',
+  description: 'Formulario de inscripción al mini-hackathon del I.E.S Aguadulce.',
   generator: 'v0.app',
   // El favicon no se declara aquí: Next detecta src/app/icon.png y añade el <link rel="icon"> solo.
 }

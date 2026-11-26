@@ -97,7 +97,7 @@ export default function Page() {
         </div>
         <div className="flex items-end justify-between gap-4">
           <h1 className="m-0 text-[clamp(42px,6vw,76px)] font-extrabold leading-[.98] tracking-[-.055em]">
-            I.E.S Al-Ándalus
+            I.E.S Aguadulce
             <br />
             <em className="not-italic text-turquesa">Mini-Hackathon</em>
           </h1>
@@ -143,7 +143,7 @@ export default function Page() {
                 </h2>
                )}
             </div>
-            <ShareDialog title="Mini-hackathon · I.E.S Al-Ándalus" text="Formulario de inscripción" />
+            <ShareDialog title="Mini-hackathon · I.E.S Aguadulce" text="Formulario de inscripción" />
           </div>
 
           {estado.estado === 'ok' ? (
@@ -361,7 +361,7 @@ export default function Page() {
         </section>
       </div>
       <footer className="block border-t border-linea py-6 text-sm leading-8 tracking-[.08em] text-texto-suave sm:flex sm:justify-between">
-        <span>MINI-HACKATHON · I.E.S AL-ÁNDALUS</span>
+        <span>MINI-HACKATHON · I.E.S AGUADULCE</span>
         <span>Ser Migrantes S.L · Desirée Rueda Torres.</span> 
         <span>Hecho para aprender, crear y compartir.</span>
       </footer>
